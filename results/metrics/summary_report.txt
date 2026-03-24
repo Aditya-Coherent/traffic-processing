@@ -1,0 +1,57 @@
+======================================================================
+  CAPSTONE PROJECT - MODEL COMPARISON SUMMARY REPORT
+======================================================================
+
+  Total images analyzed: 29
+  Models compared: 4
+
+----------------------------------------------------------------------
+  PER-MODEL SUMMARY
+----------------------------------------------------------------------
+
+  Model: YOLOv8n
+    Avg Detections/Image : 30.3
+    Avg Vehicle Dets     : 29.8
+    Avg Confidence       : 0.4222
+    Avg Inference Time   : 41.6 ms
+    FPS                  : 24.1
+    Total Detections     : 878
+
+  Model: YOLOv8s
+    Avg Detections/Image : 29.1
+    Avg Vehicle Dets     : 28.1
+    Avg Confidence       : 0.4279
+    Avg Inference Time   : 73.1 ms
+    FPS                  : 13.7
+    Total Detections     : 845
+
+  Model: YOLOv8m
+    Avg Detections/Image : 43.1
+    Avg Vehicle Dets     : 41.7
+    Avg Confidence       : 0.4839
+    Avg Inference Time   : 166.6 ms
+    FPS                  : 6.0
+    Total Detections     : 1251
+
+  Model: YOLOv8l
+    Avg Detections/Image : 31.2
+    Avg Vehicle Dets     : 30.1
+    Avg Confidence       : 0.5211
+    Avg Inference Time   : 322.3 ms
+    FPS                  : 3.1
+    Total Detections     : 906
+
+----------------------------------------------------------------------
+  KEY FINDINGS
+----------------------------------------------------------------------
+  Fastest Model          : YOLOv8n (41.6 ms)
+  Most Detections        : YOLOv8m (43.1/image)
+  Highest Confidence     : YOLOv8l (0.5211)
+
+----------------------------------------------------------------------
+  RECOMMENDATION
+----------------------------------------------------------------------
+  For real-time traffic monitoring: YOLOv8n (fastest inference)
+  For maximum detection accuracy:   YOLOv8l (highest confidence)
+
+======================================================================

@@ -1,0 +1,9 @@
+opencv-python
+numpy
+matplotlib
+seaborn
+pandas
+ultralytics
+Pillow
+scikit-image
+super-gradients

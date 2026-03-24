@@ -1,0 +1,5 @@
+Model,Avg Detections/Image,Std Detections,Avg Vehicle Detections,Avg Confidence,Avg Inference (ms),Std Inference (ms),FPS,Total Detections,Total Vehicle Detections
+YOLOv8n,30.28,3.37,29.83,0.4222,41.55,22.94,24.07,878,865
+YOLOv8s,29.14,3.3,28.1,0.4279,73.15,16.6,13.67,845,815
+YOLOv8m,43.14,3.66,41.72,0.4839,166.62,32.48,6.0,1251,1210
+YOLOv8l,31.24,1.85,30.07,0.5211,322.32,46.76,3.1,906,872

@@ -1,0 +1,85 @@
+[
+  {
+    "model": "YOLOv8n",
+    "total_images": 29,
+    "avg_detections_per_image": 30.275862068965516,
+    "std_detections": 3.3722657043855593,
+    "avg_vehicle_detections": 29.82758620689655,
+    "avg_confidence": 0.4221534406309181,
+    "avg_inference_ms": 41.55218190160291,
+    "std_inference_ms": 22.938880942709208,
+    "fps": 24.06612491175642,
+    "total_detections_all_images": 878,
+    "total_vehicle_detections": 865,
+    "class_distribution": {
+      "car": 800,
+      "bus": 61,
+      "person": 12,
+      "truck": 4,
+      "boat": 1
+    }
+  },
+  {
+    "model": "YOLOv8s",
+    "total_images": 29,
+    "avg_detections_per_image": 29.137931034482758,
+    "std_detections": 3.2981095727498877,
+    "avg_vehicle_detections": 28.103448275862068,
+    "avg_confidence": 0.42792192692177666,
+    "avg_inference_ms": 73.14662275643184,
+    "std_inference_ms": 16.599126369148962,
+    "fps": 13.671171167120894,
+    "total_detections_all_images": 845,
+    "total_vehicle_detections": 815,
+    "class_distribution": {
+      "bus": 158,
+      "car": 581,
+      "traffic light": 15,
+      "truck": 75,
+      "person": 15,
+      "motorcycle": 1
+    }
+  },
+  {
+    "model": "YOLOv8m",
+    "total_images": 29,
+    "avg_detections_per_image": 43.13793103448276,
+    "std_detections": 3.655172413793104,
+    "avg_vehicle_detections": 41.724137931034484,
+    "avg_confidence": 0.4839291519231763,
+    "avg_inference_ms": 166.62353482739678,
+    "std_inference_ms": 32.477630544815,
+    "fps": 6.001553148154535,
+    "total_detections_all_images": 1251,
+    "total_vehicle_detections": 1210,
+    "class_distribution": {
+      "car": 786,
+      "bus": 375,
+      "motorcycle": 17,
+      "person": 31,
+      "truck": 32,
+      "traffic light": 10
+    }
+  },
+  {
+    "model": "YOLOv8l",
+    "total_images": 29,
+    "avg_detections_per_image": 31.24137931034483,
+    "std_detections": 1.850539015861895,
+    "avg_vehicle_detections": 30.06896551724138,
+    "avg_confidence": 0.5210652041596703,
+    "avg_inference_ms": 322.31643282133956,
+    "std_inference_ms": 46.755200777242685,
+    "fps": 3.1025411619465935,
+    "total_detections_all_images": 906,
+    "total_vehicle_detections": 872,
+    "class_distribution": {
+      "bus": 253,
+      "car": 546,
+      "person": 33,
+      "truck": 69,
+      "motorcycle": 4,
+      "traffic light": 1
+    }
+  }
+]

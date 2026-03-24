@@ -1,0 +1,15 @@
+# Model weights (downloadable, no need to version)
+*.pt
+
+# Large image processing outputs (reproducible via scripts)
+results/image_processing/
+results/model_results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+Thumbs.db
+.DS_Store
